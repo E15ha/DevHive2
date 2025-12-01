@@ -1,0 +1,185 @@
+/* =====================================================
+   DASHBOARD — CLEAN, MINIMAL & AESTHETIC DEVHIVE STYLE
+===================================================== */
+
+.dashboard-page {
+  max-width: 1280px;
+  margin: 1rem auto 2rem;
+  padding: 1.2rem 1.8rem;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 3px 12px rgba(0,0,0,0.04);
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+/* ------------------ TITLE ------------------ */
+.page-title {
+  margin: 1rem 0 2rem 0;
+  font-size: 2rem;           /* ↓ smaller & cleaner */
+  font-weight: 800;
+  text-align: center;
+  color: #0f172a;
+}
+
+/* ------------------ STAT GRID ------------------ */
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.4rem;               /* ↓ smaller gap */
+  margin-bottom: 1.8rem;
+}
+
+/* ------------------ STAT CARDS ------------------ */
+.stat-card-row {
+  background: #ffffff;
+  border-radius: 14px;
+  padding: 1.2rem;
+  border: 1px solid #f1f1f1;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.05);
+  transition: all .2s ease;
+}
+
+.stat-card-row:hover {
+  transform: translateY(-3px);
+  background: #fafafa;
+}
+
+/* Icon Bubble */
+.stat-icon {
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f3f4ff;        /* softer */
+  color: #ff8a00;
+}
+
+.stat-content h3 {
+  font-size: 0.95rem;
+  font-weight: 600;
+  margin: 0;
+  color: #111827;
+}
+
+.stat-value {
+  font-size: 1.6rem;
+  font-weight: 700;
+  margin-top: 0.2rem;
+  color: #0f172a;
+}
+
+/* ------------------ MAIN SECTIONS ------------------ */
+.dashboard-widgets {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 1.6rem;
+}
+
+.section-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.8rem;
+  color: #0f172a;
+}
+
+
+
+/* -----------------------------------------------
+   QUICK ACTION BUTTONS
+-------------------------------------------------- */
+
+.quick-actions-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.quick-btn {
+  width: 100%;
+  padding: 1.2rem 1.4rem;
+  border-radius: 14px;
+  color: white;
+  font-weight: 550;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+
+  box-shadow: 0px 8px 25px rgba(0, 0, 0, 0.08);
+  transition: all 0.25s ease;
+}
+
+.quick-btn:hover {
+  transform: translateY(-3px) scale(1.01);
+  box-shadow: 0px 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+.quick-btn.orange {
+  background: linear-gradient(135deg, #ff7a1a, #ff4f00);
+}
+
+.quick-btn.blue {
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+}
+
+.quick-btn.green {
+  background: linear-gradient(135deg, #10b981, #059669);
+}
+
+.quick-title {
+  font-size: 1.1rem;
+  margin-bottom: 0.25rem;
+}
+
+.quick-desc {
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: #f8fafc;
+}
+
+
+/* ------------------------------------------------
+   USER LIST (Recent Logins)
+-------------------------------------------------- */
+
+.users-card {
+  padding: 1.8rem;
+}
+
+.user-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.user-item {
+  padding: 0.8rem 1rem;
+  border-radius: 10px;
+  background-color: #f3f4f6;
+  font-size: 0.85rem;
+  color: #111827;
+  transition: 0.2s ease;
+}
+
+.user-item:hover {
+  background-color: #e5e7eb;
+}
+
+
+/* ------------------------------------------------
+    RESPONSIVE
+-------------------------------------------------- */
+
+@media (max-width: 768px) {
+  .dashboard-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 500px) {
+  .dashboard-cards {
+    grid-template-columns: 1fr;
+  }
+}

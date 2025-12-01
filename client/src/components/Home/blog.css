@@ -1,0 +1,162 @@
+.blog-section {
+  padding: 4rem 20%;
+  background-color: #fff;
+  font-family: 'Poppins', sans-serif;
+}
+.blog-header {
+  text-align: center;  /* This centers inline and block elements */
+  margin-bottom: 2rem;
+}
+
+.blog-tag {
+  display: inline-block;
+  background-color: #ff9500;
+  color: #fff;
+  font-size: 0.75rem;
+  padding: 6px 14px;
+  border-radius: 20px;
+  margin-bottom: 1rem;
+}
+
+.blog-heading {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #111;
+  margin: 0; /* Optional to remove extra space */
+}
+
+
+.blog-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.main-blog {
+  flex: 2;
+  background: #fefefe;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+}
+
+.blog-img-box {
+  position: relative;
+}
+
+.blog-img-box img {
+  width: 100%;
+  display: block;
+  border-radius: 12px 12px 0 0;
+}
+
+.blog-date {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background-color: #ff9500;
+  color: #fff;
+  font-weight: 600;
+  padding: 6px 10px;
+  font-size: 0.85rem;
+  border-radius: 5px;
+  line-height: 1.2;
+  text-align: center;
+}
+
+.blog-content {
+  padding: 1.5rem;
+  max-height: 280px;         /* ✅ Correct property and syntax */
+  max-width: 420px;          /* ✅ Fix 'max: width' to 'max-width' */
+  overflow: hidden;          /* ✅ Ensures anything beyond 280px is hidden */
+}
+
+.blog-content h3 {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  margin-top: -2%;
+  color: #111;
+}
+
+.blog-content p {
+  font-size: 0.85rem;
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 0.5rem;
+}
+
+.blog-author {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  border-top: 1px solid #eee;
+  padding-top: 1rem;
+}
+
+.blog-author img {
+  width: 30px;
+  height: 30px;
+  object-fit: cover;
+}
+
+.blog-author span {
+  font-size: 0.8rem;
+  color: #111;
+  font-weight: 500;
+}
+
+.blog-icons {
+  display: flex;
+  gap: 0.5rem;
+  margin-left: auto;
+}
+
+.blog-icons img {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+.side-blogs {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+   
+}
+
+.side-blog {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  overflow: hidden;
+  position: relative;
+}
+
+.side-blog img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.side-blog .blog-date {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: #ff9500;
+  color: #fff;
+  font-weight: 600;
+  padding: 4px 10px;
+  font-size: 0.75rem;
+  border-radius: 5px;
+  line-height: 1.2;
+}
+
+.side-blog p {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #111;
+  padding: 1rem;
+  line-height: 1.4;
+}

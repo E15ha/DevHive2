@@ -1,0 +1,220 @@
+.footer-section {
+  background-color: #0b0d2b;
+  color: #fff;
+  padding: 1rem 1%;
+  font-family: 'Poppins', sans-serif;
+}
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding-bottom: 2rem;
+  gap: 1rem;
+  padding: 2rem 10%;
+}
+
+/* Left Text Block */
+.footer-top-left {
+  flex: 1 1 50%;
+}
+
+.footer-top-left h2 {
+  margin-right: 57%;
+  font-size: 1.7rem;
+  color: #fff;
+}
+
+.footer-top-left span {
+  color: #ff9500;
+}
+
+.footer-top-left p {
+  color: #ccc;
+  margin-top: 0.5rem;
+  font-size: 0.75rem;
+}
+
+/* Right Email + Button */
+.footer-top-right {
+  flex: 1 1 50%;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  margin-top: -17%;
+  
+}
+
+.subscribe-box {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.subscribe-box input {
+  padding: 0.8rem 1rem;
+  border-radius: 6px;
+  border: none;
+  background-color: #1a1d3b;
+  color: #fff;
+  width: 260px;
+}
+
+.subscribe-box button {
+  padding: 0.8rem 1.2rem;
+  background-color: #ff9500;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+
+
+/* Middle Content */
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  padding-top: 2rem;
+  margin-top: -1%;
+  padding-left: 10%;
+  padding-right: 10%;
+}
+
+
+.footer-col {
+  flex: 1;
+  min-width: 100px;
+}
+
+.footer-col h4 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.footer-col ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-col ul li {
+  color: #ccc;
+  font-size: 0.7rem;
+  margin-bottom: 0.5rem;
+  cursor: pointer;
+}
+
+.footer-col ul li:hover {
+  color: #ff9500;
+}
+
+.footer-col p {
+  font-size: 0.75rem;
+  color: #bbb;
+  line-height: 1.2;
+}
+
+/* Clock box */
+.clock-box {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.clock-icon {
+  background-color: #ff9500;
+  padding: 0.7rem;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.clock-icon img {
+  width: 18px;
+  height: 18px;
+}
+
+.clock-text strong {
+  display: block;
+  color: #fff;
+  font-size: 0.85rem;
+  margin-bottom: 0.2rem;
+}
+
+.clock-text p {
+  margin: 0;
+  font-size: 0.75rem;
+  color: #ccc;
+}
+
+/* Recent Posts */
+.recent-post {
+  display: flex;
+  gap: 0.7rem;
+  margin-bottom: 1rem;
+  align-items: center;
+}
+
+.recent-post img {
+  width: 40px;
+  height: 40px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.recent-post small {
+  color: #aaa;
+  font-size: 0.75rem;
+}
+
+.recent-post p {
+  margin: 0;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #fff;
+}
+
+/* Bottom */
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+  margin-top: 2rem;
+  padding-top: 1rem;
+  padding-left: 30%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer-bottom p {
+  font-size: 0.7rem;
+  color: #aaa;
+}
+
+.footer-bottom p span {
+  color: #ff9500;
+}
+
+.social-icons {
+  display: flex;
+  gap: 0.8rem;
+  padding-right: 14%;
+}
+
+.social-icons img {
+  width: 14px;
+  height: 14px;
+  background-color: #1a1d3a;
+  padding: 6px;
+  border-radius: 4px;
+  cursor: pointer;
+}

@@ -1,0 +1,126 @@
+.SKill-section {
+  background: white;
+  padding: 3rem 1rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center; 
+}
+
+.Tag {
+  background-color: #ff9500;
+  color: white;
+  font-weight: 600;
+  font-size: 0.85rem;
+  padding: 0.3rem 1rem;
+  border-radius: 80px;
+  margin-bottom: 1%;
+  display: inline-block;
+}
+
+.main-heading {
+  font-size: 2.1rem;
+  font-weight: bold;
+  color: #111;
+  margin-bottom: 0.5rem;
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 2rem;
+  max-width: 1100px;
+  margin: auto;
+  margin-top: 2%;
+}
+
+.plan-card {
+  background: #f7f4ff;
+  border-radius: 1rem;
+  padding: 2rem;
+  text-align: left;
+  transition: transform 0.3s ease;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.plan-card:hover {
+  transform: scale(1.05);
+}
+
+.image-box {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 0.5rem;
+}
+
+.image-box img {
+  width: 80px;
+  height: 68px;
+}
+
+.plan-title {
+  color: #555;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-top: -40%;
+}
+
+.plan-level {
+  font-size: 1.5rem;
+  font-weight: 550;
+ margin-top: -2%;
+
+}
+
+.plan-subtitle {
+  margin-top: -7%;
+  color: #000000;
+  font-size: 0.8rem;
+  margin-bottom: 1.5rem;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 1.5rem;
+  font-size: 0.7rem;
+  color: #777;
+  gap: 0.6rem; 
+}
+.tick {
+  width: 11px;
+  height: 11px;
+  flex-shrink: 0;
+  padding-right: 3%;
+}
+
+
+.feature-list li {
+  margin-bottom: 0.5rem;
+  display: flex;
+  align-items: center;
+}
+
+
+.start-button {
+  width: 100%;
+  background: #ff9500;
+  color: white;
+  padding: 0.6rem;
+  border: none;
+  border-radius: 0.4rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.start-button:hover {
+  background: #e68500;
+}
+
+.note {
+  font-size: 0.6rem;
+  color: #666;
+  text-align: center;
+  margin-top: 0.8rem;
+}

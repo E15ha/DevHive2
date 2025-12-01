@@ -1,0 +1,65 @@
+.filter-bar { 
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 24px;
+
+  width: 100%;              /* full responsive width */
+  max-width: 1050px;        /* limit same as before */
+  margin: 0 auto;           /* center horizontally */
+  padding: 14% 20px 20px 10px;  /* FIX: removed 14% top padding */
+  background-color: #fff;
+}
+
+
+.search-box {
+  display: flex;
+  align-items: center;
+  background: #f9f9f9;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  padding: 7px 18px;
+  width: 350px;
+  height: 48px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.search-box input {
+  border: none;
+  background: transparent;
+  outline: none;
+  width: 100%;
+  font-size: 15px;
+  color: #333;
+}
+
+.search-icon {
+  color: #555;
+  font-size: 16px;
+  margin-left: 10px;
+}
+
+.filter-button {
+  display: flex;
+  align-items: center;
+  background: #f9f9f9;
+  border: 1px solid #dcdcdc;
+  border-radius: 12px;
+  padding: 12px 18px;
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  min-width: 140px;
+  justify-content: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.filter-button:hover {
+  background-color: #efefef;
+}
+
+.filter-button .icon {
+  margin-right: 8px;
+  font-size: 18px;
+  color: #444;
+}

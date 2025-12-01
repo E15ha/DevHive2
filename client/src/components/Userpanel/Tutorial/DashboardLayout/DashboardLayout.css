@@ -1,0 +1,113 @@
+
+/* src/layouts/DashboardLayout.css */
+
+/* Base Shell (No Sidebar) */
+.dh-shell.no-sidebar {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f7f9fc;
+}
+
+/* Right Content (Full Width) */
+.dh-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  background: #fff;
+  min-width: 0;
+}
+
+/* Header Bar */
+.dh-topbar {
+  height: 68px;
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  background: #fff;
+  border-bottom: 1px solid #e5e7eb;
+  border-radius: 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.dh-topbar h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 700;
+  color: #111418;
+}
+
+/* Main Body */
+.dh-body {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  background: #f8fafc;
+}
+/* Back button beside the title */
+.dh-back-btn {
+  background: none;
+  border: none;
+  color: #111418;
+  cursor: pointer;
+  margin-right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.dh-back-btn:hover {
+  color: #2563eb; /* subtle blue hover */
+  transform: translateX(-2px);
+}
+
+@media (prefers-color-scheme: dark) {
+  .dh-back-btn {
+    color: #e9eef3;
+  }
+  .dh-back-btn:hover {
+    color: #60a5fa;
+  }
+}
+
+/* Dark Mode (Optional) */
+@media (prefers-color-scheme: dark) {
+  .dh-shell.no-sidebar {
+    background: #0b0d10;
+  }
+  .dh-right {
+    background: #0f1318;
+    color: #e9eef3;
+  }
+  .dh-topbar {
+    background: #0f1318;
+    color: #e9eef3;
+    border-bottom: 1px solid #222933;
+  }
+}
+/* hide the sidebar completely */
+.dh-left {
+  display: none !important;
+}
+
+/* expand right content to full width */
+.dh-right {
+  width: 100%;
+  margin-left: 0;
+}
+
+/* hide top heading bar */
+.dh-topbar {
+  display: none !important;
+}
+
+/* make sure the body fills the screen */
+.dh-body {
+  padding: 2rem;
+  width: 100%;
+}
+

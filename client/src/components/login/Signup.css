@@ -1,0 +1,247 @@
+/* ======================================
+   MAIN WRAPPER — No Large Margins
+====================================== */
+.signup-wrapper-fixed {
+  display: flex;
+  justify-content: center;         /* CENTER horizontally */
+  align-items: center;             /* CENTER vertically */
+  gap: 60px;                       /* Equal spacing */
+  padding: 40px 0;
+  width: 100%;
+  max-width: 1250px;               /* FIXED CENTER WIDTH */
+  margin: 0 auto;                  /* LEFT & RIGHT AUTO → PERFECT CENTER */
+  font-family: "Poppins", sans-serif;
+}
+
+
+.signup-visual-area {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.signup-visual-area::after {
+  content: '';
+  position: absolute;
+  bottom: -33.75%;
+  left: 8.1%;
+  width: 49.3%;
+  height: 30%; /* Adjust gradient height */
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.2), transparent);
+  z-index: 1;
+}
+.signup-visual-img {
+  width: 90%;
+  height: auto;
+  object-fit: cover;
+  border-radius: 0 !important;     /* NO CORNER ROUNDING */
+}
+
+/* Text overlay */
+.signup-visual-text {
+  position: absolute;
+  bottom: -25%;
+  left: 10%;
+  color: #fff;
+  max-width: 70%;
+}
+
+.signup-visual-text h2 {
+  white-space: nowrap;       /* 👈 Text ko single line me force karega */
+  font-size: 2rem;         /* Optional */
+  line-height: 1.2;
+  padding-right: 6rem;
+}
+
+.signup-visual-text p {
+    font-size: 0.9rem;
+  color: #ededed;
+  line-height: 1.5;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ======================================
+   RIGHT FORM SECTION
+====================================== */
+.signup-form-section {
+  flex: 1;
+  max-width: 420px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* Center vertically */
+  padding-top: 10px;
+}
+
+.signup-form-section h2 {
+  font-size: 2rem;
+  margin-bottom: 6px;
+  font-weight: 700;
+}
+
+.signup-form-section p {
+  margin-bottom: 18px;
+  font-size: 0.95rem;
+}
+
+.signup-form-section a {
+  color: #ff9500;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+/* ======================================
+   FORM + INPUTS
+====================================== */
+.signup-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Name row */
+.signup-name-row {
+  display: flex;
+  gap: 15px;
+}
+
+.signup-input-group {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.signup-input-group label {
+  margin-bottom: 4px;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.signup-input-group input {
+  padding: 0.9rem;
+  background: #f1f3f5;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 200px;
+}
+
+.signup-input-group input:focus {
+  border-color: #ff9500;
+  background: #fff;
+  box-shadow: 0 0 0 2px rgba(255, 149, 0, 0.25);
+}
+
+/* Email input shared styling */
+input[type="email"] {
+  padding: 0.9rem;
+  width: 100%;
+  background: #f1f3f5;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+input[type="email"]:focus {
+  border-color: #ff9500;
+  background: #fff;
+  box-shadow: 0 0 0 2px rgba(255, 149, 0, 0.25);
+}
+
+/* ======================================
+   PASSWORD INPUT + EYE ICON
+====================================== */
+.signup-pass-wrapper {
+  position: relative;
+  width: 100%;
+}
+
+.signup-pass-wrapper input {
+  width: 100%;
+  padding: 0.9rem 2.8rem 0.9rem 1rem;
+  background: #f1f3f5;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.signup-pass-wrapper input:focus {
+  border-color: #ff9500;
+  background: #fff;
+  box-shadow: 0 0 0 2px rgba(255, 149, 0, 0.25);
+}
+
+/* Eye icon */
+.signup-pass-eye {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #555;
+}
+
+/* ======================================
+   PASSWORD VALIDATION BOX
+====================================== */
+.signup-pass-validation {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+}
+
+.validation-text {
+  margin: 4px 0;
+}
+
+.validation-text.success {
+  color: green;
+}
+
+.validation-text.error {
+  color: red;
+}
+
+/* ======================================
+   SUBMIT BUTTON
+====================================== */
+.signup-submit-btn {
+  width: 40%;
+  background: #ff9500;
+  border: none;
+  padding: 0.9rem;
+  border-radius: 8px;
+  color: #fff;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.2s ease;
+  margin-top: 5px;
+}
+
+.signup-submit-btn:hover {
+  background: #e48700;
+}
+
+/* ======================================
+   RESPONSIVE
+====================================== */
+@media (max-width: 900px) {
+  .signup-wrapper-fixed {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .signup-visual-area {
+    display: none; /* hide left image */
+  }
+
+  .signup-submit-btn {
+    width: 100%;
+  }
+
+  .signup-name-row {
+    flex-direction: column;
+  }
+}

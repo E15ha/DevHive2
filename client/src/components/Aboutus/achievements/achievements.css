@@ -1,0 +1,176 @@
+
+.ABOUT-hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center; 
+  padding: 25px 0; 
+ 
+  gap: 10px;
+  background-color: #f7f7f9;
+  border-bottom: 1px solid #E4E4E7;
+  flex-wrap: wrap; 
+}
+
+.hero-Left h1 {
+  font-size: 40px;
+  font-weight: 600;
+  align-items: center;
+  color: #10111A;
+  font-family: 'Be Vietnam Pro', sans-serif;
+  margin: 0;
+ 
+    
+  
+}
+
+.hero-Left {
+  display: flex;
+  align-items: center; 
+  height: 100%;
+   padding-left: 12.5%;
+}
+
+.center-heading {
+  display: flex;
+  align-items: center;
+  height: 100%;
+  
+}
+
+
+.hero-right p {
+  max-width: 600px;
+  font-size: 14px;
+  line-height: 1.4;
+  color: #59595A;
+  font-family: 'Be Vietnam Pro', sans-serif;
+  margin: 0;
+}
+
+.achievements-section {
+  background-color: #f9f9f9;
+  padding: 15px 12.5%;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+.achievements-header {
+  text-align: left;
+  max-width: 1000px;
+  margin: 0;
+}
+
+.achievements-header h2 {
+  font-size: 48px;
+  font-weight: 500;
+  color: #10111A;
+  margin-bottom: 20px;
+  font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.achievements-header p {
+  font-size: 14px;
+  color: #59595A;
+  font-family: 'Be Vietnam Pro', sans-serif;
+  line-height: 1.6;
+  white-space: nowrap;   /* Force text in one line */
+  overflow: hidden;      /* Hide overflow if text is too long */
+}
+
+
+/* ===== ACHIEVEMENTS: section spacing (match goals) ===== */
+.achievements-section{
+  background-color: #f9f9f9;
+  padding: 60px 12.5%;
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+}
+
+/* optional: heading/para, same scale as goals */
+.achievements-header h2{
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 1.2;
+  color: #10111A;
+  margin: 0 0 16px;
+}
+.achievements-header p{
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #59595A;
+  margin: 0;
+  /* remove nowrap if you want multi-line text */
+  /* white-space: normal; overflow: visible; text-overflow: clip; */
+}
+
+/* ===== grid (match goals grid) ===== */
+.achievements-grid{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+@media (max-width: 900px){
+  .achievements-grid{ grid-template-columns: 1fr; }
+}
+
+/* ===== card (same as goals card) ===== */
+.achievement-card{
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 30px;                    /* NEW padding */
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+  transition: transform .3s ease;
+}
+.achievement-card:hover{ transform: translateY(-6px); }
+
+/* ===== icon box (same size/colors) ===== */
+.icon-box{
+  width: 45px;
+  height: 45px;
+  background: #FFF9F0;
+  border: 1px solid #FFEACC;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.icon-box img{
+  width: 28px;
+  height: 28px;
+}
+
+/* ===== text (same scale as goals) ===== */
+.text-box h3{
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #262626;
+  margin: 0 0 8px;
+}
+.text-box p{
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #59595A;
+  margin: 0;
+}
+
+/* ===== responsive padding tweak (optional but nice) ===== */
+@media (max-width: 768px){
+  .achievement-card{ padding: 24px; }
+}
+@media (max-width: 480px){
+  .achievements-section{ padding: 40px 6%; gap: 40px; }
+  .achievement-card{ padding: 20px; }
+}

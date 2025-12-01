@@ -1,0 +1,54 @@
+.bee-container {
+  position: relative;
+  display: inline-block;
+}
+
+.bee-img-sm {
+  width: 40px;
+  height: 40px;
+}
+
+.bee-img-md {
+  width: 64px;
+  height: 64px;
+}
+
+.bee-img-lg {
+  width: 96px;
+  height: 96px;
+}
+
+.float {
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.bee-message {
+  position: absolute;
+  top: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: white;
+  padding: 6px 10px;
+  border-radius: 8px;
+  box-shadow: 0 0 4px rgba(0,0,0,0.1);
+  font-size: 10px;
+}
+
+.bee-message-tail {
+  position: absolute;
+  bottom: -4px;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  background: white;
+  transform: translateX(-50%) rotate(45deg);
+}

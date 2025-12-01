@@ -1,0 +1,164 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap');
+
+.skill-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  padding: 5rem 10%;
+  font-family: 'Poppins', sans-serif;
+  position: relative;
+  flex-wrap: nowrap;
+  background-color: #f6f6ff;
+  gap: 2rem;
+  overflow: hidden;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+
+}
+
+.skill-left {
+  flex: 1 1 45%;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-top: 3rem;
+  padding-left: 2.5rem; /* ✅ slight right shift */
+}
+
+.skill-left .tag {
+  background: #ff9500;
+  color: white;
+  font-size: 0.9rem;
+  padding: 6px 12px;
+  border-radius: 20px;
+  display: inline-block;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.text-skill h2 {
+  font-size: 2.25rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  line-height: 1.25;
+
+}
+
+.skill-left .subtitle {
+  font-size: 0.8rem;
+  color: #555;
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+  max-width: 550px;
+}
+
+.quote-box {
+  border-left: 4px solid #ff9500;
+  padding-left: 1rem;
+  margin-bottom: 2rem;
+  color: #666;
+  font-size: 0.8rem;
+  max-width: 550px;
+}
+
+.explore-btn {
+  background: #ff9500;
+  color: white;
+  border: none;
+  padding: 12px 24px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.explore-btn:hover {
+  background-color: #e67e00;
+}
+
+.skill-right {
+  flex: 1 1 50%;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 0%;
+  margin-top: -7%;
+ 
+
+}
+
+
+.bg-element {
+  position: absolute;
+  width: 100%;
+  max-width: 370px;
+  z-index: 0;
+  opacity: 0.3;
+}
+
+.card-grid {
+  position: relative;
+  z-index: 2;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2.5rem 1rem;
+  
+}
+
+.skill-card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+  max-width: 180px;
+  min-height: 190px;
+  text-align: left;
+}
+
+.skill-card img {
+  width: 36px;
+  margin-bottom: 1rem;
+}
+
+.skill-card h4 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+
+.skill-card p {
+  font-size: 0.8rem;
+  color: #444;
+  margin: 0.5rem 0 1rem;
+  line-height: 1.4;
+}
+
+.skill-card .link {
+  font-weight: 600;
+  font-size: 0.85rem;
+  color: #000;
+}
+
+.skill-card:nth-child(1),
+.skill-card:nth-child(4) {
+  transform: translateY(30px);
+}
+
+.star-img {
+  position: absolute;
+  top: 500px;
+  right: 700px;
+  width: 60px;
+  opacity: 0.7;
+  z-index: 2;
+  animation: floatStar 6s ease-in-out infinite;
+}
+
+@keyframes floatStar {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+  100% { transform: translateY(0); }
+}

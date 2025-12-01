@@ -1,0 +1,122 @@
+
+.community-platforms {
+  text-align: center;
+  padding: 4rem 2rem;
+  background-color: #fcfcfc;
+  font-family: 'Gilroy-Bold', sans-serif;
+}
+
+
+.section-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 2rem;
+}
+
+.platform-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.platform-card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 2rem;
+  width: 270px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.platform-card:hover {
+  transform: translateY(-5px);
+}
+
+.platform-header {
+  background: #e68500;
+  
+  color: #fff;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  display: flex;
+  align-items: center;
+  padding: 0.8rem 1.2rem;
+  margin: -2rem -2rem 1.5rem -2rem;
+}
+
+.platform-logo-circle {
+  width: 40px;
+  height: 40px;
+  background: #fff;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-right: 0.8rem;
+}
+
+.platform-logo-circle img {
+  width: 35px;
+  height: 35px;
+}
+
+.platform-name {
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+.platform-desc {
+  font-size: 14px;
+  margin-bottom: 1rem;
+  color: #444;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 1.5rem 0;
+}
+
+.feature-list li {
+  display: flex;
+  align-items: center;
+  font-size: 14px;
+  margin-bottom: 0.6rem;
+  color: #333;
+}
+
+.tick-icon {
+  width: 18px;
+  height: 18px;
+  margin-right: 0.5rem;
+}
+
+.btn-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 1rem;
+}
+
+.join-btn {
+  background-color: #e68500;
+  color: #fff;
+  padding: 0.8rem 1.8rem;
+  border-radius: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  transition: background 0.3s ease;
+}
+
+.join-btn:hover {
+  background-color: #e68500;
+}

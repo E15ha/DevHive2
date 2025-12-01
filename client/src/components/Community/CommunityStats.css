@@ -1,0 +1,68 @@
+.community-stats-section {
+  position: relative;
+  width: 95%;
+  height: 100%;
+  height: auto;
+  background: #1a1d3b;
+  padding: 4rem 2rem;
+  overflow: hidden;
+}
+
+.community-bg {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+  z-index: 1;
+}
+
+.community-overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  top: 0;
+  left: 0;
+  opacity: 0.6;
+  z-index: 2;
+}
+
+.stats-container {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  color: white;
+  gap: 2rem;
+}
+
+.stats-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-width: 140px;
+  text-align: center;
+  color: white; /* Make sure text is visible */
+}
+
+.stats-icon {
+  font-size: 3rem; /* Adjust as needed */
+  margin-bottom: 0.6rem;
+}
+
+.stats-label {
+  font-size: 1rem;
+  color: #ccc;
+  margin-bottom: 0.3rem;
+}
+
+.stats-value {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #fff;
+}
+

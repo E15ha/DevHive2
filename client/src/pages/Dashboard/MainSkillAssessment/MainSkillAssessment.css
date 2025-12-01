@@ -1,0 +1,88 @@
+.carousel-wrapper {
+  padding: 2rem;
+  text-align: center;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 100%; /* ✅ full width */
+  max-width: none; /* ✅ override max-width */
+  margin: 0 auto;
+}
+.skill-result-table {
+  width: 100%;
+  margin-top: 12px;
+  font-family: 'Poppins', sans-serif;
+}
+
+.skill-result-table .thead,
+.skill-result-table .row {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  padding: 6px 0;
+  align-items: center;
+}
+
+.skill-result-table .thead {
+  font-weight: 700;
+  color: #333;
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 6px;
+}
+
+.skill-result-table .cell.mod {
+  font-weight: 600;
+  color: #222;
+}
+
+.skill-result-table .cell.lvl {
+  font-weight: 600;
+  color: #444;
+  white-space: nowrap; /* prevent breaking */
+}
+
+/* Add spacing between rows */
+.skill-result-table .row {
+  padding: 6px 0;
+  border-bottom: 1px solid #f1f1f1;
+}
+
+/* Better visual badges */
+.lvl--beginner {
+  color: #1e90ff;
+}
+
+.lvl--intermediate {
+  color: #f39c12;
+}
+
+.lvl--advanced {
+  color: #e74c3c;
+}
+.badge {
+  width: 125px;
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-weight: 700;
+  font-size: 15px;
+  display: inline-block;
+  margin-left: 6px;
+}
+
+/* COLOR THEMES */
+.badge--beginner {
+  background: #e3f2ff;
+  color: #0077cc;
+  border: 1px solid #b8ddff;
+}
+
+.badge--intermediate {
+  background: #ffe2c2;
+  color: #ff7a00;
+  border: 1px solid #ffb478;
+}
+
+.badge--advanced {
+  background: #ffe0e0;
+  color: #d63031;
+  border: 1px solid #ff9e9e;
+}

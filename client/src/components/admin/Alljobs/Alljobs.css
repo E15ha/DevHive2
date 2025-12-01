@@ -1,0 +1,157 @@
+/* ---------- Job Table Container ---------- */
+.job-table-container {
+  padding: 15px 25px;
+  background-color: #f9faf9;
+  min-height: 100vh;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* ---------- Heading ---------- */
+.job-table-heading {
+  font-size: 26px;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 30px;
+  color: #111827;
+}
+
+/* ---------- Table ---------- */
+.job-table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  font-size: 15px;
+}
+
+.job-table th,
+.job-table td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.job-table th {
+  background-color: #f3f4f6;
+  font-weight: 600;
+  color: #374151;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.job-table tr:nth-child(even) {
+  background-color: #fdf5f0; /* light orange tint */
+}
+
+.job-table tr:hover {
+  background-color: #ffe9d6; /* hover orange */
+}
+
+/* ---------- Actions Column ---------- */
+.job-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+}
+
+/* ---------- Buttons ---------- */
+.edit-btn,
+.add-btn,
+.save-btn {
+  background-color: #ff6600; /* DevHive orange */
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.delete-btn,
+.cancel-btn {
+  background-color: #dc3545; /* DevHive red */
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+}
+
+.edit-btn:hover,
+.add-btn:hover,
+.save-btn:hover {
+  background-color: #e05500; /* darker orange hover */
+  transform: scale(1.05);
+}
+
+.delete-btn:hover,
+.cancel-btn:hover {
+  background-color: #a71d2a; /* darker red hover */
+  transform: scale(1.05);
+}
+
+/* ---------- Edit Modal ---------- */
+.edit-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 400px;
+  transform: translate(-50%, -50%);
+  background-color: #fff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  z-index: 9999;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  animation: fadeIn 0.3s ease;
+}
+
+.edit-modal h2 {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+  color: #111827;
+  font-weight: 600;
+}
+
+.edit-modal input,
+.edit-modal select,
+.edit-modal textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.edit-buttons {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+}
+
+/* ---------- Animation ---------- */
+@keyframes fadeIn {
+  from {
+    transform: translate(-50%, -60%);
+    opacity: 0;
+  }
+  to {
+    transform: translate(-50%, -50%);
+    opacity: 1;
+  }
+}

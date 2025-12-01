@@ -1,0 +1,135 @@
+/* NAVBAR MAIN */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 40px;
+  margin: 10px auto;
+  width: 93%;
+  background-color: var(--brand-white);
+  border-radius: 16px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.25),
+              0 2px 10px rgba(0,0,0,0.1);
+  font-family: 'Segoe UI', sans-serif;
+  position: relative;
+  z-index: 10;
+}
+
+/* LEFT LOGO */
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  height: 55px;
+  margin-right: 10px;
+}
+
+.logo-text {
+  font-size: 22px;
+  font-weight: 700;
+  color: #000;
+}
+
+.highlight {
+  color: var(--brand-orange);
+}
+
+/* CENTER MENU */
+.navbar-center {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+.navbar-center li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+}
+
+/* RIGHT BUTTONS */
+.navbar-right {
+  display: flex;
+  gap: 15px;
+}
+
+.login-btn {
+  background: #f4f4f4;
+  padding: 8px 20px;
+  border-radius: 30px;
+  color: #333;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.Start-btn {
+  background: #ff9500;
+  padding: 8px 25px;
+  border-radius: 30px;
+  color: black;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* MOBILE MENU ICON */
+.menu-icon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* -------------------------
+      RESPONSIVE DESIGN
+-------------------------- */
+@media (max-width: 900px) {
+  .navbar {
+    padding: 12px 20px;
+  }
+  
+  .navbar-center,
+  .navbar-right {
+    display: none;
+  }
+
+  .menu-icon {
+    display: block;
+  }
+
+  /* Mobile menu open */
+  .navbar-center.active {
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 90px;
+    left: 0;
+    width: 100%;
+    background: white;
+    padding: 20px 0;
+    border-radius: 0 0 16px 16px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+    gap: 20px;
+    text-align: center;
+    z-index: 9;
+  }
+
+  .navbar-center li a {
+    font-size: 18px;
+  }
+
+  .navbar-right {
+    display: none;
+  }
+}
+
+/* BUTTONS FOR MOBILE */
+@media (max-width: 600px) {
+  .logo {
+    height: 45px;
+  }
+
+  .logo-text {
+    font-size: 18px;
+  }
+}

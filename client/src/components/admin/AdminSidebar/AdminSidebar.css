@@ -1,0 +1,94 @@
+.admin-sidebar {
+  
+  width: 240px;
+  min-height: 100vh;
+  background: #fff;
+  border-right: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0;
+  margin-top:-2.5%;
+}
+
+.logo-wrapper {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+}
+
+
+.logo-box {
+  width: 3rem;
+  height: 3rem;
+  background: transparent; 
+  color: white;
+  font-weight: bold;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.5rem;
+}
+
+.logo-text {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #1f2937;
+}
+
+.logo-text {
+  font-size: 1.4rem;
+  font-weight: 700;
+  color: #0a1a2f;
+}
+
+/* MENU */
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 0 1rem;
+}
+
+/* MENU LINKS */
+.menu-link {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 14px;
+  font-size: 0.95rem;
+  text-decoration: none;
+  color: #2f3c4f;
+  border-radius: 12px;
+  transition: 0.25s ease;
+}
+
+/* ICON FIX – THIS IS IMPORTANT */
+.menu-link .menu-icon {
+  font-size: 1.2rem;
+  width: 20px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* HOVER */
+.menu-link:hover {
+  background: #f8f9fb;
+  transform: translateX(4px);
+}
+
+/* ACTIVE STATE */
+.menu-link.active {
+  background: #ff8a00 !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  box-shadow: 0 4px 10px rgba(255,138,0,0.3);
+}
+
+/* LOGOUT */
+.logout:hover {
+  background: #ffe8e8;
+  color: #d92626;
+}

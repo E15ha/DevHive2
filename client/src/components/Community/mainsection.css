@@ -1,0 +1,119 @@
+/* =====================
+   LAYOUT
+===================== */
+.community-hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 4rem;
+  padding: 4rem 11%;
+  background: #ffff;
+}
+
+/* LEFT IMAGE */
+.community-hero__image img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* =====================
+   RIGHT CONTENT
+===================== */
+.community-hero__content {
+  display: flex;
+  flex-direction: column;
+  gap: 22px; /* 🔥 title, desc aur button ke darmiyan gap zyada */
+}
+
+.community-hero__eyebrow {
+  font-family: 'Gilroy-Bold', sans-serif;
+  font-size: 16px;
+  letter-spacing: 8px;
+  font-weight: 600;
+  text-transform: uppercase;
+  color: #EC651B;
+}
+
+.community-hero__title {
+  font-family: 'Gilroy-Bold', sans-serif;
+  font-size: 30px;
+  line-height: 1.2;
+  letter-spacing: 5px;
+  color: #10111A;
+  font-weight: 600;
+  margin: 0;
+  text-align: left;
+}
+
+.community-hero__title span {
+  position: relative;
+}
+
+.community-hero__title span::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -3px;
+  height: 4px;
+  background: #EC651B;
+  border-radius: 2px;
+  opacity: 0.85;
+}
+
+.community-hero__desc {
+  font-family: 'Inter', sans-serif;
+  font-size: 14px;
+  line-height: 29px;
+  color: #97918B;
+  margin-top: 2%;
+}
+
+/* =====================
+   BUTTON
+===================== */
+.community-hero__cta {
+    text-decoration: none; 
+  
+ 
+  width: fit-content;
+  padding: 20px 40px;
+  font-family: 'Gilroy-Bold', sans-serif;
+  font-size: 13px;
+  line-height: 22px;
+  background: #ff7a18;
+  color: #fff;
+  border: none;
+  align-content: center;
+  border-radius: 12px;
+  font-weight: 600;
+  box-shadow: 0 16px 32px rgba(255, 122, 24, 0.2);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.community-hero__cta:hover {
+  
+    background: #ffa94d;
+  transform: translateY(-2px);
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 900px) {
+  .community-hero {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .community-hero__image {
+    order: -1; /* image top */
+  }
+
+  .community-hero__content {
+    margin-top: 2rem;
+    align-items: center; /* 🔥 button center ho mobile me */
+  }
+}

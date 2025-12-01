@@ -1,0 +1,173 @@
+.goals {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 24px;
+  padding-left: 12%;
+  padding-right: 12%;
+  background-color: #f7f7f9;
+}
+
+.goals__header h2 {
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-size: 48px;
+  font-weight: 500;
+  font-size: clamp(32px, 5vw, 48px);
+  line-height: 1.2;
+  color: #262626;
+  margin: 0 0 12px;
+}
+
+.goals__header p {
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+    padding-left: 1%;
+  line-height: 1.5;
+  color: #59595A;
+  max-width: 900px;
+  margin: 0;
+}
+.goals__grid{
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding-top: 6%;
+  gap: 30px;
+  padding-left: 1%;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+@media (max-width: 900px){
+  .goals__grid{ grid-template-columns: 1fr; }
+}
+
+/* ===== GOALS: card = achievements card ===== */
+.goal-card{
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.03);
+  transition: transform .3s ease;
+}
+.goal-card:hover{ transform: translateY(-6px); }
+
+/* ===== GOALS: icon box = achievements icon ===== */
+.goal-card__icon{
+  width: 45px;
+  height: 45px;
+  background: #FFF9F0;
+  border: 1px solid #FFEACC;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.goal-card__icon img{
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+/* ===== GOALS: text = achievements text ===== */
+.goal-card__text h3{
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-weight: 600;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #262626;
+  margin: 0 0 8px;
+}
+.goal-card__text p{
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.5;
+  color: #59595A;
+  margin: 0;
+}
+/* Compact CTA box */
+.goals__cta {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  background: #FFFFFF;
+  border-radius: 12px;
+  padding: 30px 40px;
+  margin-top: 40px;
+
+  /* NEW overlap tweak */
+  margin-bottom: -65px; /* footer ke andar push karega */
+  z-index: 5; /* footer ke upar rakhega */
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1); /* thoda shadow for depth */
+}
+
+
+.goals__cta-image {
+  position: absolute;
+  right: 20%;
+  top: 50%;
+  transform: translateY(-50%);
+  max-height: 100%;
+  max-width: 280px;
+  object-fit: contain;
+  z-index: 0;
+}
+.goals__cta-text,
+.goals__cta-btn {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center; /* vertically center inside their own column */
+}
+
+.goals__cta-text h1,
+.goals__cta-text h3 {
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-weight: 600;
+  font-size: 28px;
+  line-height: 1.2;
+  margin: 0 0 12px; /* space below heading */
+  color: #262626;
+}
+
+.goals__cta-text h1 span,
+.goals__cta-text h3 span {
+  color: #FF9500; /* orange keyword */
+}
+
+.goals__cta-text p {
+  font-family: 'Be Vietnam Pro', sans-serif;
+  font-weight: 400;
+  font-size: 14px;
+  line-height: 1.6;
+  color: #4C4C4D;
+  margin: 0; /* remove default margin */
+  max-width: 500px; /* limit line length */
+}
+.Goals__cta-btn {
+  background: #f57c00;
+  color: #fff;
+  padding: 0.75rem 1.8rem;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+  display: inline-block;
+}
+
+.Goals__cta-btn:hover {
+  background: #e56f00;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(245, 124, 0, 0.3);
+}
+
+.Goals__cta-btn:active {
+  transform: scale(0.97);
+}

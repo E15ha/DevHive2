@@ -1,0 +1,74 @@
+.skill-result-card {
+  background: linear-gradient(to bottom right, #f6d7ae, #fff);
+  padding: 1.5rem;
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+
+/* Main Header */
+.skill-result-header {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 0.3rem;
+}
+
+/* Subline */
+.sr-subline {
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 1.6rem;
+  line-height: 1.4;
+}
+
+/* Content Wrapper */
+.skill-result-content {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.4rem;
+}
+
+/* Button */
+.skill-result-btn {
+  background-color: #ff9500;
+  color: white;
+  padding: 0.75rem 1.6rem;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 1rem;
+  transition: 0.2s ease;
+}
+
+.skill-result-btn:hover {
+  background-color: #e07b00;
+}
+
+/* Bee Positioning */
+.skill-result-bee {
+  position: absolute;
+  right: 8px;
+  top: 8px;
+  width: 110px;
+  opacity: 0.9;
+}
+
+.skill-result-bee img {
+  width: 100%;
+  animation: floatBee 3s ease-in-out infinite;
+}
+.sr-subline strong {
+  font-weight: 600;
+  color: #1d1d1d;
+}
+
+/* Float animation */
+@keyframes floatBee {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+}

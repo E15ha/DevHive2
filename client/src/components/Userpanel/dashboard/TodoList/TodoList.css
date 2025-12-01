@@ -1,0 +1,169 @@
+/* THEME — Devhive Orange */
+:root {
+  --accent: #ff6a00;       /* primary orange */
+  --accent-600: #e65d00;   /* hover */
+  --accent-100: #fff0e6;   /* light bg */
+  --gray-100: #f3f4f6;
+  --gray-300: #e5e7eb;
+  --gray-500: #6b7280;
+  --success: #16a34a;
+  --danger: #dc2626;
+}
+
+/* Card */
+.todo-card {
+  background: #fff;
+  padding: 1rem 1rem 0.75rem;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0,0,0,.06);
+}
+
+/* Header with right-top add */
+.todo-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: .5rem;
+}
+.todo-title {
+  font-size: 1.1rem;
+  font-weight: 700;
+  letter-spacing: .2px;
+}
+
+/* Plus icon button */
+.icon-btn {
+  display: inline-flex;
+  align-items: center; justify-content: center;
+  width: 34px; height: 34px;
+  border-radius: 10px;
+  border: 1px solid var(--gray-300);
+  background: #fff;
+  cursor: pointer;
+  transition: transform .12s ease, box-shadow .12s ease, background .12s ease, border-color .12s ease;
+}
+.icon-btn:hover { box-shadow: 0 2px 6px rgba(0,0,0,.06); }
+.icon-btn:active { transform: translateY(1px); }
+.icon-btn.primary { background: var(--accent-100); border-color: #ffd2b8; }
+.icon-btn.primary:hover { background: #ffe3d1; }
+.icon-btn.secondary { background: #f8fafc; }
+.icon-btn.danger { background: #fff5f5; border-color: #fecaca; }
+
+/* Slide-down new form */
+.todo-new {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: .5rem;
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height .25s ease, margin .25s ease;
+  margin: 0;
+}
+.todo-new.open { max-height: 80px; margin: .4rem 0 .8rem; }
+
+.todo-input, .todo-edit-input {
+  width: 100%;
+  padding: .7rem .85rem;
+  border: 1px solid var(--gray-300);
+  border-radius: 10px;
+  background: #fff;
+  outline: none;
+}
+.todo-input:focus, .todo-edit-input:focus {
+  border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(255,106,0,.15);
+}
+
+.btn {
+  appearance: none;
+  border: 1px solid var(--gray-300);
+  background: #fff;
+  border-radius: 10px;
+  padding: .55rem .9rem;
+  cursor: pointer;
+}
+.btn.add-submit {
+  border-color: var(--accent);
+  background: var(--accent);
+  color: #fff;
+}
+.btn.add-submit:hover { background: var(--accent-600); }
+
+/* List */
+.todo-list { list-style: none; margin: 0; padding: 0; }
+.todo-item {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: .55rem .25rem;
+  border-bottom: 1px dashed var(--gray-100);
+}
+.todo-item:last-child { border-bottom: 0; }
+
+.todo-left { display: flex; align-items: center; gap: .7rem; min-width: 0; }
+.todo-text {
+  white-space: nowrap; overflow: hidden; text-overflow: ellipsis;
+  font-size: .98rem;
+}
+
+/* DONE state -> “complete” look */
+.todo-item.done .todo-text {
+  color: var(--gray-500);
+  text-decoration: line-through;
+  opacity: .8;
+}
+
+/* Large themed checkbox (custom) */
+.chk-large {
+  --size: 24px;
+  position: relative;
+  display: inline-flex; align-items: center;
+}
+.chk-large input {
+  position: absolute; inset: 0;
+  width: var(--size); height: var(--size);
+  opacity: 0; cursor: pointer; margin: 0;
+}
+.chk-large .box {
+  width: var(--size); height: var(--size);
+  border-radius: 8px;
+  border: 2px solid var(--gray-300);
+  background: #fff;
+  display: inline-block;
+  transition: all .15s ease;
+  box-shadow: inset 0 0 0 0 var(--accent);
+}
+
+/* checked -> orange fill + tick */
+.chk-large input:checked + .box {
+  border-color: var(--accent);
+  background: var(--accent);
+  box-shadow: inset 0 0 0 0 var(--accent);
+}
+.chk-large input:checked + .box::after {
+  content: "";
+  position: absolute;
+  left: 6px; top: 11px; /* tick placement */
+  width: 6px; height: 12px;
+  border: solid #fff;
+  border-width: 0 3px 3px 0;
+  transform: rotate(45deg) translate(-1px, -3px);
+}
+
+/* focus ring */
+.chk-large input:focus + .box {
+  box-shadow: 0 0 0 3px rgba(255,106,0,.20);
+}
+
+/* Actions */
+.todo-actions { display: flex; gap: 8px; }
+
+/* Footer */
+.todo-footer {
+  display: flex; align-items: center; justify-content: space-between;
+  padding-top: .6rem;
+  margin-top: .6rem;
+  border-top: 1px solid var(--gray-100);
+}
+.btn.secondary.small {
+  padding: .35rem .6rem;
+  border-radius: 8px;
+}

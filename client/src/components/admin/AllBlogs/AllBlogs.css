@@ -1,0 +1,143 @@
+/* -------- Container (same card style) -------- */
+.all-blogs {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 15px 25px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.all-blogs h2 {
+  font-size: 26px;
+  margin-bottom: 30px;
+  color: #000;
+  font-weight: 700;
+  text-align: center;
+  display: flex; justify-content: center; align-items: center;
+}
+
+/* -------- Table -------- */
+.blog-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.blog-table thead {
+  background: #f9f9f9;
+  color: #000;
+}
+
+.blog-table th,
+.blog-table td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.blog-table tr:nth-child(even) { background: #fdf5f0; }
+.blog-table tr:hover { background: #ffe9d6; }
+
+.blog-table th {
+  text-transform: uppercase;
+  letter-spacing: .5px;
+  font-weight: 600;
+}
+
+/* -------- Helpers -------- */
+.status-msg {
+  text-align: center;
+  font-size: 16px;
+  color: #666;
+  padding: 20px 0;
+}
+
+.nowrap { white-space: nowrap; }
+.truncate {
+  max-width: 560px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* -------- Actions (buttons with icons) -------- */
+.actions { display: flex; gap: 10px; align-items: center; }
+
+.edit-btn, .delete-btn {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all .2s ease-in-out;
+}
+
+.edit-btn { background: #ff6600; color: #fff; }
+.edit-btn:hover { background: #e05500; transform: scale(1.05); }
+
+.delete-btn { background: #dc3545; color: #fff; }
+.delete-btn:hover { background: #a71d2a; transform: scale(1.05); }
+
+/* -------- Inline edit card (row-expand) -------- */
+.edit-row td { background: #fff; }
+.edit-card {
+  margin-top: 10px;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 16px;
+  background: #fafafa;
+  box-shadow: 0 6px 14px rgba(0,0,0,.04);
+}
+
+.edit-card h3 {
+  margin: 0 0 12px;
+  font-size: 18px;
+  color: #111;
+}
+
+.label { display: block; font-weight: 600; margin: 8px 0 6px; color: #111; }
+
+.input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #dcdcdc;
+  border-radius: 10px;
+  font-size: 14px;
+  outline: none;
+  background: #fff;
+  transition: border .2s, box-shadow .2s;
+}
+
+.input:focus {
+  border-color: #ff6600;
+  box-shadow: 0 0 0 3px rgba(255,102,0,.12);
+}
+
+.section-edit {
+  border: 1px dashed #e5e7eb;
+  border-radius: 10px;
+  padding: 12px;
+  background: #fff;
+  margin-bottom: 10px;
+}
+
+/* modal-like action bar */
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 8px;
+}
+
+/* -------- Responsive -------- */
+@media (max-width: 640px) {
+  .blog-table th, .blog-table td { padding: 12px; }
+  .truncate { max-width: 240px; }
+}

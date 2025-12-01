@@ -1,0 +1,78 @@
+/* PAGE WRAPPER WITH ORANGE OUTLINE */
+.eval-container {
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 80px;
+
+  background: #ffffff;
+  border: 6px solid #ff7a00;         /* ⭐ ORANGE OUTLINE */
+  box-sizing: border-box;
+
+  padding: 40px;
+  border-radius: 12px;               /* soft edges */
+}
+
+/* LEFT TIMER AREA */
+.timer-box {
+  text-align: center;
+}
+
+.timer-box h2 {
+  font-size: 42px;
+  font-weight: 700;
+  color: #ff7a00;
+  margin: 0;
+}
+
+.timer-box p {
+  font-size: 14px;
+  color: #555;
+  margin-top: 4px;
+}
+
+/* CENTER AREA */
+.center-box {
+  text-align: center;
+}
+
+.center-box h3 {
+  font-size: 20px;
+  color: #222;
+  margin-top: 16px;
+}
+
+/* ERROR MESSAGE */
+.error {
+  color: red;
+  margin-top: 15px;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+/* SIMPLE FLOAT (VERY SUBTLE) */
+.center-box Lottie,
+.lottie {
+  animation: softFloat 2.5s ease-in-out infinite;
+}
+
+@keyframes softFloat {
+  0% { transform: translateY(0px); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0px); }
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .eval-container {
+    flex-direction: column;
+    gap: 40px;
+    padding: 20px;
+  }
+
+  .timer-box h2 {
+    font-size: 34px;
+  }
+}

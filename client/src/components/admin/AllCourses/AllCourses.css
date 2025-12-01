@@ -1,0 +1,161 @@
+/* ---------- Container ---------- */
+.all-courses {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 15px 25px;
+  background: #fff;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.all-courses h2 {
+  font-size: 26px;
+  margin-bottom: 30px;
+  color: #000;
+  font-weight: 700;
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ---------- Table ---------- */
+.course-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 15px;
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.course-table thead {
+  background: #f9f9f9;
+  color: #000;
+}
+
+.course-table th,
+.course-table td {
+  padding: 14px 18px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+.course-table tr:nth-child(even) {
+  background: #fdf5f0;           /* light orange tint */
+}
+
+.course-table tr:hover {
+  background: #ffe9d6;           /* hover orange */
+}
+
+.course-table th {
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  font-weight: 600;
+}
+
+/* ---------- Actions ---------- */
+.actions {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+/* ---------- Buttons ---------- */
+.edit-btn,
+.delete-btn {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.2s ease-in-out;
+}
+
+.edit-btn {
+  background: #ff6600;
+  color: #fff;
+}
+.edit-btn:hover {
+  background: #e05500;
+  transform: scale(1.05);
+}
+
+.delete-btn {
+  background: #dc3545;
+  color: #fff;
+}
+.delete-btn:hover {
+  background: #a71d2a;
+  transform: scale(1.05);
+}
+
+/* ---------- Empty / Loading ---------- */
+.status-msg {
+  text-align: center;
+  font-size: 16px;
+  color: #666;
+  margin-top: 10px;
+}
+
+/* ---------- Modal ---------- */
+.edit-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  width: 420px;
+  max-width: calc(100% - 40px);
+  transform: translate(-50%, -50%);
+  background: #fff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, .15);
+  z-index: 9999;
+  animation: fadeIn .25s ease;
+}
+
+.edit-modal h3 {
+  margin: 0 0 14px;
+  font-size: 20px;
+  color: #111;
+}
+
+.edit-modal input,
+.edit-modal select {
+  width: 100%;
+  padding: 10px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #dcdcdc;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+}
+.edit-modal input:focus,
+.edit-modal select:focus {
+  border-color: #ff6600;
+  box-shadow: 0 0 0 3px rgba(255,102,0,.12);
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  justify-content: flex-end;
+  margin-top: 6px;
+}
+
+@keyframes fadeIn {
+  from { transform: translate(-50%, -56%); opacity: 0; }
+  to   { transform: translate(-50%, -50%); opacity: 1; }
+}
+
+/* ---------- Responsive ---------- */
+@media (max-width: 640px) {
+  .all-courses { padding: 14px; }
+  .course-table th, .course-table td { padding: 12px; }
+  .actions { gap: 8px; }
+}

@@ -1,0 +1,111 @@
+/* =============================
+      ADD JOB – DEVHIVE THEME
+==============================*/
+
+/* Container */
+.form-container {
+   min-height:100vh;
+  padding: 2rem 1rem;
+  margin: -2% auto;
+  padding: 30px 40px;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  
+}
+
+/* Form title */
+.form-heading {
+  font-size: 32px;
+  font-weight: 800;
+  text-align: center;
+  margin-bottom: 35px;
+  color: #1e1e1e;
+  letter-spacing: 0.3px;
+}
+
+/* Layout */
+.form-layout {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+/* Inputs */
+.form-input,
+.form-textarea,
+.form-select {
+  width: 100%;
+  padding: 14px 14px;
+  font-size: 16px;
+  border: 2px solid #e4e4e4;
+  border-radius: 12px;
+  background-color: #fffdfb;
+  transition: 0.25s ease;
+  color: #1e1e1e;
+  font-weight: 500;
+}
+
+.form-input:focus,
+.form-textarea:focus,
+.form-select:focus {
+  border-color: #ff8a00;
+  box-shadow: 0 0 0 3px rgba(255, 138, 0, 0.2);
+  outline: none;
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 130px;
+}
+
+/* Custom dropdown icon */
+.form-select {
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 140 140' xmlns='http://www.w3.org/2000/svg'%3E%3Cpolyline points='20,50 70,100 120,50' stroke='%23ff8a00' stroke-width='10' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 1rem center;
+  background-size: 1rem;
+}
+
+/* Submit button */
+.form-button {
+  padding: 15px;
+  font-size: 17px;
+  font-weight: 700;
+  background: #ff8a00;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.25s ease-in-out;
+  letter-spacing: 0.5px;
+}
+
+.form-button:hover {
+  background: #e67900;
+  transform: translateY(-2px);
+}
+
+/* Toast fixes */
+.Toastify__toast-container {
+  z-index: 3000 !important;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .form-container {
+    padding: 20px;
+  }
+
+  .form-heading {
+    font-size: 26px;
+  }
+
+  .form-input,
+  .form-textarea,
+  .form-select {
+    font-size: 15px;
+    padding: 12px;
+  }
+}

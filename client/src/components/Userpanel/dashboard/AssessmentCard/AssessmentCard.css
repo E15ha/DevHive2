@@ -1,0 +1,71 @@
+.assessment-card {
+  background: linear-gradient(to bottom right, #f6d7ae, #fff);
+  padding: 1.5rem;
+  position: relative; /* ✅ required for absolute children */
+  border-radius: 10px;
+  overflow: hidden;   /* 🔁 optional: hide overflow if bee goes outside */
+}
+
+.assessment-header {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.assessment-desc {
+  color: #555;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+  padding-right: 4rem;
+}
+
+.assessment-btn {
+  background-color: #ff9500;
+  color: white;
+  padding: 0.5rem 1.2rem;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+}
+
+.assessment-btn:hover {
+  background-color: #ea580c;
+}
+
+.assessment-bee {
+  position: absolute; /* ✅ fix positioning */
+  right: 10px;
+  top: 2%;
+  width: 140px;
+  max-width: 13%;
+  z-index: 1;
+}
+
+.assessment-bee img {
+  width: 100%;
+  animation: floatBee 3s ease-in-out infinite; /* optional floating effect */
+}
+
+@keyframes floatBee {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+
+}
+.assessment-mods {
+  margin: 12px 0;
+  display: grid;
+  gap: 6px;
+}
+.assessment-mod-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 14px;
+}
+.mod-name {
+  font-weight: 600;
+  text-transform: uppercase;
+}
+.mod-level {
+  color: #444;
+}
+

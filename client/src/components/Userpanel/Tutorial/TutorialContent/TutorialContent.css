@@ -1,0 +1,1235 @@
+/* TutorialContent.css */
+
+.tc-container {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+ background: #f9fafb;
+font-family: "Poppins", sans-serif;
+}
+/* Header section */
+.tc-header {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 16px 24px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.tc-header h1 {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: #111418;
+}
+
+/* Back arrow button */
+.tc-back-btn {
+  background: none;
+  border: none;
+  color: #111418;
+  font-size: 20px;
+  cursor: pointer;
+  margin-right: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.tc-back-btn:hover {
+  color: #2563eb; /* nice subtle blue hover */
+  transform: translateX(-2px);
+}
+
+
+.tc-main-content {
+  display: flex;
+  flex: 1;
+  overflow: hidden;
+}
+
+.tc-courses-container {
+  flex: 1;
+  padding: 1rem;
+  overflow-y: auto;
+}
+
+.tc-courses-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: 1.5rem;
+  margin-top: -1%;
+}
+
+.tc-courses-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.25rem;
+}
+.tc-course-card {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid rgba(0,0,0,0.05);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  display: flex;
+  flex-direction: column;
+  transition: transform .25s ease, box-shadow .25s ease;
+  cursor: pointer;
+}
+.tc-course-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 14px 32px rgba(0,0,0,0.12);
+}
+
+/* Clean, centered, proportional course images */
+.tc-course-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;          /* keeps perfect video-style ratio */
+  overflow: hidden;
+  border-radius: 16px 16px 0 0;  /* rounded top corners */
+  background-color: #f8fafc;     /* subtle neutral bg for no-image cases */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Image itself */
+.tc-course-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;             /* crop cleanly instead of stretching */
+  object-position: center;
+  display: block;
+  transition: transform 0.3s ease, filter 0.3s ease;
+  border-radius: inherit;        /* matches parent rounding */
+}
+
+/* Hover effect (subtle zoom for interactivity) */
+.tc-course-card:hover .tc-course-image img {
+  transform: scale(1.05);
+  filter: brightness(1.03);
+}
+
+/* Optional: graceful fallback if image missing */
+.tc-course-fallback {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border-radius: 16px 16px 0 0;
+  background: #ffe7cf;
+  color: #9a4a00;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  letter-spacing: 0.4px;
+}
+
+.tc-course-content {
+  padding: 1rem;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.tc-course-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 0.5rem;
+}
+
+.tc-course-description {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 0.75rem;
+  display: -webkit-box;
+  line-clamp: 2;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+.tc-course-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.9rem;
+  color: #777;
+}
+
+/* ---------- Level Badge ---------- */
+.tc-level-badge {
+  padding: 4px 10px;
+  border-radius: 8px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: inline-block;
+}
+
+.tc-level-beginner {
+  background: #ff6b00;
+  color: #ffffff;
+}
+
+.tc-level-intermediate {
+ background: #ff6b00;
+  color: #ffffff;
+}
+
+.tc-level-advanced {
+  background: #ff6b00;
+  color: #ffffff;
+}
+
+.tc-course-stats {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 0.75rem;
+}
+
+.tc-progress-bar {
+  width: 100%;
+  background-color: #e5e7eb;
+  border-radius: 9999px;
+  height: 0.5rem;
+}
+
+.tc-progress-fill {
+  background-color: #3b82f6;
+  height: 0.5rem;
+  border-radius: 9999px;
+}
+
+.tc-progress-text {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-top: 0.25rem;
+}
+
+/* ────────────────────────────────
+   🧭 Sidebar - DevHive Modern Theme
+──────────────────────────────── */
+.tc-side-panel {
+  width: 20rem;
+  background: #fffdf9;
+  border-right: 1px solid #ffe6cc;
+  box-shadow: 4px 0 12px rgba(255, 153, 0, 0.05);
+  overflow-y: auto;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Scrollbar styling */
+.tc-side-panel::-webkit-scrollbar {
+  width: 8px;
+}
+.tc-side-panel::-webkit-scrollbar-thumb {
+  background: #ffd699;
+  border-radius: 6px;
+}
+.tc-side-panel::-webkit-scrollbar-thumb:hover {
+  background: #ffb84d;
+}
+
+/* Header */
+.tc-panel-header {
+  padding: 1.25rem 1rem;
+  border-bottom: 1px solid #ffe0b2;
+  background: #fffaf5;
+}
+
+.tc-panel-title-wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.tc-panel-title {
+  font-size: 1.125rem;
+  font-weight: 700;
+  color: #000000;
+  margin: 0;
+}
+
+.tc-close-btn {
+  background: none;
+  border: none;
+  color: #b36b00;
+  cursor: pointer;
+  padding: 0.25rem;
+  transition: color 0.2s ease;
+}
+.tc-close-btn:hover {
+  color: #ff9f40;
+}
+
+/* Description */
+.tc-panel-description {
+  font-size: 0.9rem;
+  color: #5b5b5b;
+  margin-top: 0.4rem;
+  line-height: 1.5;
+}
+
+/* Modules Section */
+.tc-modules-section {
+  padding: 1rem;
+}
+
+.tc-modules-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #ff6b00;
+  margin-bottom: 0.8rem;
+  letter-spacing: 0.3px;
+}
+
+/* Module List */
+.tc-module-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+/* Module Card */
+.tc-module-item {
+  border: 1px solid #ffe6cc;
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 6px rgba(255, 153, 0, 0.05);
+}
+
+.tc-module-header {
+  padding: 0.8rem 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.25s ease;
+  background: #fffaf5;
+}
+.tc-module-header:hover {
+  background-color: #fff3e0;
+}
+
+.tc-module-header.active {
+  background: linear-gradient(145deg, #fff5e6, #ffffff);
+  border-left: 4px solid #ff9f40;
+  box-shadow: inset 0 0 6px rgba(255, 153, 0, 0.1);
+}
+
+/* Module Info */
+.tc-module-info {
+  display: flex;
+  align-items: center;
+}
+.tc-module-icon {
+  height: 1.25rem;
+  width: 1.25rem;
+  margin-right: 0.6rem;
+  color: #ff9f40;
+}
+.tc-module-name {
+  font-weight: 600;
+  color: #333;
+}
+.tc-module-arrow {
+  height: 1rem;
+  width: 1rem;
+  color: #b36b00;
+}
+
+/* Module Content */
+.tc-module-content {
+  background-color: #fffdf9;
+  padding: 0.6rem 0.8rem;
+  border-top: 1px dashed #ffe6cc;
+}
+
+/* Lessons */
+.tc-lessons-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+}
+.tc-lesson-item {
+  padding: 0.55rem 0.8rem;
+  border-radius: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: all 0.25s ease;
+  font-size: 0.9rem;
+  color: #444;
+}
+.tc-lesson-item:hover {
+  background-color: #fff8f0;
+  transform: translateX(2px);
+}
+.tc-lesson-item.active {
+  background: linear-gradient(145deg, #fff2e6, #fff);
+  border-left: 4px solid #ff9f40;
+}
+.tc-lesson-item.completed {
+  background-color: #fdfaf4;
+  border-left: 4px solid #10b981;
+  color: #065f46;
+}
+
+.tc-lesson-icon {
+  height: 1rem;
+  width: 1rem;
+  margin-right: 0.6rem;
+  color: #ff9f40;
+}
+.tc-lesson-name {
+  font-size: 0.875rem;
+  color: #374151;
+}
+
+.tc-no-lessons {
+  font-size: 0.85rem;
+  color: #777;
+  padding: 0.5rem;
+  font-style: italic;
+}
+
+/* Projects Section */
+.project-section {
+  background: #fffdf9;
+  border: 1px solid #ffe6cc;
+  border-radius: 14px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 6px rgba(255, 153, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+.project-section:hover {
+  box-shadow: 0 4px 12px rgba(255, 153, 0, 0.12);
+}
+.tc-projects-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #ff6b00;
+  margin-bottom: 0.4rem;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+}
+
+.tc-project-item {
+  padding: 0.5rem;
+  border-radius: 0.25rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.tc-project-item:hover {
+  background-color: #ffffff;
+}
+
+.tc-project-item.active {
+  background-color: #ffffff;
+  box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.tc-project-icon {
+  height: 1rem;
+  width: 1rem;
+  margin-right: 0.5rem;
+  color: #6b7280;
+}
+
+.tc-project-name {
+  font-size: 0.875rem;
+  color: #374151;
+}
+
+.tc-content-area {
+  flex: 1;
+  overflow-y: auto;
+  background-color: #ffffff;
+}
+
+.tc-lesson-content {
+  padding: 1.5rem;
+}
+
+.tc-lesson-heading {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #1f2937;
+  margin-bottom: 1rem;
+}
+
+.tc-video-container {
+  margin-bottom: 1.5rem;
+}
+
+.tc-video-container iframe {
+  width: 100%;
+  height: 315px;
+  border-radius: 0.5rem;
+}
+
+.tc-section {
+  margin-bottom: 1.5rem;
+}
+
+.tc-section-content {
+  margin-bottom: 1rem;
+  line-height: 1.6;
+  color: #374151;
+}
+
+.tc-section-image img {
+  width: 100%;
+  max-width: 100%;
+  border-radius: 12px;
+  object-fit: cover;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  margin-top: 0.5rem;
+}
+.tc-section-content {
+  color: #333;
+  font-size: 16px;
+  line-height: 1.7;
+  background: #fffefb;
+  padding: 1rem 1.2rem;
+  border-radius: 10px;
+  border: 1px solid #ffe9d6;
+}
+.tc-section {
+  margin-bottom: 2rem;
+  border-bottom: 1px dashed #fdd5a5;
+  padding-bottom: 1.5rem;
+}
+
+.tc-section-image img {
+  border-radius: 0.5rem;
+  max-width: 40%;
+}
+
+.tc-code-example {
+  margin-bottom: 1rem;
+}
+
+.tc-code-label {
+  font-size: 1.125rem;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 0.5rem;
+}
+
+.tc-code-block {
+  background: linear-gradient(145deg, #fff8f3, #ffffff);
+  border: 1px solid #ffe0b2;
+  border-radius: 12px;
+  padding: 1.2rem 1.4rem;
+  color: #2d2d2d;
+  font-family: 'Fira Code', 'Source Code Pro', monospace;
+  font-size: 15px;
+  line-height: 1.6;
+  box-shadow: 0 4px 10px rgba(255, 153, 0, 0.1);
+  position: relative;
+  overflow-x: auto;
+  margin: 1.2rem 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.tc-code-block:hover {
+  box-shadow: 0 6px 16px rgba(255, 153, 0, 0.2);
+  transform: translateY(-2px);
+}
+
+.tc-code-block::-webkit-scrollbar {
+  height: 8px;
+}
+.tc-code-block::-webkit-scrollbar-thumb {
+  background-color: #ffb84d;
+  border-radius: 10px;
+}
+.tc-code-block::-webkit-scrollbar-track {
+  background-color: #fff3e0;
+}
+.tc-code-block .tag { color: #ff9800; font-weight: 600; }
+.tc-code-block .attr { color: #e67e22; }
+.tc-code-block .string { color: #ff7043; }
+
+
+.tc-code-block pre {
+  margin: 0;
+  font-family: "Monaco", "Menlo", "Ubuntu Mono", monospace;
+  font-size: 0.875rem;
+}
+
+.tc-try-button {
+ 
+  padding: 0.5rem 1rem;
+  background-color: #3b82f6;
+  color: #ffffff;
+  border: none;
+  border-radius: 0.25rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.tc-try-button:hover {
+  background-color: #2563eb;
+}
+
+.tc-project-content {
+  padding: 1.5rem;
+  background: #fffdf9;
+  border-radius: 1rem;
+  border: 1px solid #ffe6cc;
+  box-shadow: 0 3px 8px rgba(255, 153, 0, 0.06);
+}
+
+.tc-project-heading {
+  font-size: 1.75rem;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 1rem;
+}
+.tc-project-description {
+  color: #555;
+  line-height: 1.6;
+  margin-bottom: 1.5rem;
+}
+
+/* Details Section */
+.tc-project-details {
+  margin-bottom: 1.5rem;
+}
+.tc-details-label {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 0.75rem;
+}
+
+.tc-details-card {
+  background: #fffaf5;
+  padding: 1rem 1.25rem;
+  border: 1px solid #ffe6cc;
+  border-radius: 0.75rem;
+  box-shadow: 0 2px 6px rgba(255, 153, 0, 0.05);
+}
+
+
+.tc-detail-item {
+  font-size: 0.95rem;
+  color: #444;
+  margin-bottom: 0.5rem;
+}
+
+.tc-detail-label {
+  font-weight: 600;
+  color: #000000;
+}
+.tc-topics-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.tc-topic-badge {
+  padding: 0.35rem 0.75rem;
+  background: linear-gradient(145deg, #fff5e6, #fffaf2);
+  border: 1px solid #ffcc80;
+  color: #ff6b00;
+  font-size: 0.8rem;
+  border-radius: 9999px;
+  font-weight: 500;
+  transition: all 0.25s ease;
+}
+
+.tc-topic-badge:hover {
+  background: linear-gradient(145deg, #fff1dc, #fff7ee);
+  transform: translateY(-2px);
+}
+
+/* Workspace Area */
+.tc-workspace {
+  background: #fffaf5;
+  border: 1px solid #ffe6cc;
+  padding: 1.25rem;
+  border-radius: 0.75rem;
+  margin-top: 1rem;
+  box-shadow: 0 2px 6px rgba(255, 153, 0, 0.05);
+}
+.tc-workspace-description {
+  font-size: 0.875rem;
+  color: #6b7280;
+  margin-bottom: 1rem;
+}
+
+.tc-editor-placeholder {
+  background: #fff4e5;
+  height: 16rem;
+  border-radius: 0.75rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px dashed #ffcc80;
+  color: #ff9f40;
+  font-weight: 500;
+}
+
+/* Empty State */
+.tc-empty-state {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  padding: 1.5rem;
+  text-align: center;
+}
+
+.tc-empty-icon {
+  height: 4rem;
+  width: 4rem;
+  color: #ffb84d;
+  margin-bottom: 1rem;
+}
+
+.tc-empty-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #000000;
+  margin-bottom: 0.5rem;
+}
+
+.tc-empty-description {
+  color: #6b7280;
+  max-width: 28rem;
+  margin-bottom: 1rem;
+  line-height: 1.6;
+}
+
+.tc-empty-hint {
+  font-size: 0.875rem;
+  color: #b36b00;
+}
+
+/* Loading */
+.tc-loading-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.tc-loading-text {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ff6b00;
+}
+
+/* Error */
+.tc-error-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.tc-error-text {
+  color: #ef4444;
+  font-size: 1.125rem;
+  margin-bottom: 1rem;
+}
+
+/* Back Button */
+.tc-back-button {
+  padding: 0.6rem 1.25rem;
+  background: linear-gradient(90deg, #ff9f40, #ff6b00);
+  color: #fff;
+  border: none;
+  border-radius: 0.5rem;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.tc-back-button:hover {
+  background: linear-gradient(90deg, #ffb259, #ff751a);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(255, 153, 0, 0.25);
+}
+/* Add to TutorialContent.css */
+
+.tc-submission-status {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
+
+.tc-status-incomplete {
+  background-color: #fef3c7;
+  border: 1px solid #f59e0b;
+}
+
+.tc-status-approved {
+  background-color: #d1fae5;
+  border: 1px solid #10b981;
+}
+
+.tc-status-rejected {
+  background-color: #fee2e2;
+  border: 1px solid #ef4444;
+}
+
+.tc-status-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.tc-status-text {
+  font-weight: 600;
+}
+
+.tc-feedback {
+  margin-top: 0.75rem;
+}
+
+.tc-feedback-label {
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.tc-feedback-content {
+  font-style: italic;
+}
+
+.tc-submission-form {
+  margin-top: 1rem;
+}
+
+.tc-form-group {
+  margin-bottom: 1rem;
+}
+
+.tc-form-label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+
+.tc-form-input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+}
+
+.tc-form-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.tc-form-input:disabled {
+  background-color: #f9fafb;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+.tc-message {
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+  margin-bottom: 1rem;
+}
+
+.tc-success {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.tc-error {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+
+.tc-submit-button {
+  padding: 0.75rem 1.5rem;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.tc-submit-button:hover:not(:disabled) {
+  background-color: #2563eb;
+}
+
+.tc-submit-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.tc-approved-message {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color: #fff4e5;
+  border-radius: 0.5rem;
+  color: #b45309;
+  font-weight: 500;
+  border: 1px solid #ffb366 !important;
+
+}
+
+/* Add to TutorialContent.css */
+
+.tc-submission-status {
+  margin-bottom: 1.5rem;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 1px solid;
+}
+
+.tc-status-incomplete {
+  background-color: #fef3c7;
+  border-color: #f59e0b;
+  color: #92400e;
+}
+
+.tc-status-approved {
+  background-color: #fff4e5 !important;   /* soft orange bg */
+  border-color: #ffb366 !important;       /* orange border */
+  color: #b45309 !important;    
+}
+
+.tc-status-rejected {
+  background-color: #fee2e2;
+  border-color: #ef4444;
+  color: #991b1b;
+}
+
+.tc-status-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.5rem;
+}
+
+.tc-status-text {
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.tc-feedback {
+  margin-top: 0.75rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+.tc-feedback-label {
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+}
+
+.tc-feedback-content {
+  font-style: italic;
+  line-height: 1.5;
+}
+
+.tc-submission-form {
+  margin-top: 1rem;
+}
+
+.tc-form-group {
+  margin-bottom: 1rem;
+}
+
+.tc-form-label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+  color: #374151;
+}
+
+.tc-form-input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 1rem;
+  transition: border-color 0.2s;
+}
+
+.tc-form-input:focus {
+  outline: none;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.tc-form-input:disabled {
+  background-color: #f9fafb;
+  color: #6b7280;
+  cursor: not-allowed;
+}
+
+.tc-message {
+  padding: 0.75rem;
+  border-radius: 0.375rem;
+  margin-bottom: 1rem;
+}
+
+.tc-success {
+  background-color: #d1fae5;
+  color: #065f46;
+  border: 1px solid #10b981;
+}
+
+.tc-error {
+  background-color: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #ef4444;
+}
+
+.tc-submit-button {
+  padding: 0.75rem 1.5rem;
+  background-color: #ff6b00;
+  color: white;
+  border: none;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.tc-submit-button:hover:not(:disabled) {
+  background-color: #2563eb;
+}
+
+.tc-submit-button:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.tc-approved-message {
+  margin-top: 1rem;
+  padding: 1rem;
+  background-color:#fff4e5;
+  border-radius: 0.5rem;
+  color:  #b45309;
+  font-weight: 500;
+  border: 1px solid #ff9f40;
+}
+
+/* Add to TutorialContent.css */
+
+/* Module progress styles */
+.tc-module-progress {
+  display: flex;
+  align-items: center;
+  margin-left: auto;
+}
+
+.tc-module-progress-bar {
+  width: 50px;
+  height: 6px;
+  background-color: #e5e7eb;
+  border-radius: 3px;
+  margin-right: 8px;
+  overflow: hidden;
+}
+
+.tc-module-progress-fill {
+  height: 100%;
+  background-color: #ff9f40;
+}
+
+.tc-module-progress-text {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* Completed item styles */
+.tc-lesson-item.completed,
+.tc-project-item.completed {
+  background: linear-gradient(135deg, #fff5e6, #fffaf2);
+  border-left: 4px solid #ff9f40;
+  box-shadow: 0 3px 8px rgba(255, 153, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.tc-lesson-complete-icon,
+.tc-project-complete-icon,
+.tc-module-complete-icon {
+  width: 16px;
+  height: 16px;
+  color: #ff9f40;
+  margin-left: auto;
+}
+
+/* Lesson actions */
+.tc-lesson-actions {
+  display: flex;
+  gap: 1rem;
+  margin-top: 2rem;
+  align-items: center;
+}
+.tc-start-project-box {
+  background: #f8fafc;
+  border: 2px dashed #cbd5e1;
+  padding: 30px;
+  text-align: center;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.tc-start-btn {
+  background-color: #ff9f40;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 6px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 15px;
+  transition: background 0.3s;
+}
+
+.tc-start-btn:hover {
+  background-color: #ff9f40;
+}
+
+.tc-deadline-badge {
+  background: #fff4e5;       /* soft orange background */
+  color: #b45309;            /* dark orange text */
+  border: 1px solid #ffcc80;
+  padding: 19px 15px;
+  border-radius: 6px;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: space-between;
+  font-weight: 600;
+}
+
+.tc-deadline-badge.expired {
+  background: #fef2f2;
+  color: #991b1b;
+  border-color: #fecaca;
+}
+
+.tc-late-alert {
+  background: #fff5f5;
+  border: 1px solid #feb2b2;
+  padding: 20px;
+  border-radius: 8px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.tc-extension-btn {
+  background: #e53e3e;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+}
+.tc-mark-complete-btn {
+  padding: 0.75rem 1.5rem;
+  background-color: #ff9f40;
+  color: white;
+  border: none;
+  border-radius: 0.375rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.tc-mark-complete-btn:hover:not(:disabled) {
+  background-color: #ff9f40;
+}
+
+.tc-mark-complete-btn:disabled {
+  background-color: #9ca3af;
+  cursor: not-allowed;
+}
+
+.tc-progress-message {
+  padding: 0.5rem 1rem;
+  border-radius: 0.375rem;
+  font-size: 0.875rem;
+}
+
+.tc-progress-message.tc-success {
+  background-color: #d1fae5;
+  color: #ff9f40;
+}
+
+.tc-progress-message.tc-error {
+  background-color: #fee2e2;
+  color: #991b1b;
+}
+ .tc-certificate-box {
+  background-color: #f0fff0;
+  border: 1px solid #feb2b2;
+  border-radius: 10px;
+  padding: 12px;
+  margin-top: 12px;
+  text-align: center;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+.tc-certificate-message {
+  color: #ff9f40;
+  font-weight: 500;
+  margin-bottom: 8px;
+}
+
+.tc-download-btn {
+  background-color: #ff9900;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.tc-download-btn:hover {
+  background-color: #ff7b00;
+  transform: scale(1.03);
+}
+
+/* Dark mode */
+@media (prefers-color-scheme: dark) {
+  .tc-header {
+    background: #0f1318;
+    border-bottom: 1px solid #222933;
+  }
+  .tc-header h1,
+  .tc-back-btn {
+    color: #e9eef3;
+  }
+  .tc-back-btn:hover {
+    color: #60a5fa;
+  }
+}

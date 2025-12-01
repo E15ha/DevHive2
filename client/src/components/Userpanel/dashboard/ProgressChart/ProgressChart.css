@@ -1,0 +1,63 @@
+.progress-card {
+  padding: 1.5rem;
+  background-color: white;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+  position: relative;
+}
+.progress-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+.progress-bee {
+  position: absolute;
+  top: 0.5rem;
+  right: 0.5rem;
+}
+.progress-chart-container {
+  height: 250px;
+  margin-bottom: 1rem;
+}
+.progress-stats {
+  display: flex;
+  gap: 1rem;
+}
+.stat-box {
+  background-color: #fff7ed;
+  padding: 1rem;
+  border-radius: 8px;
+  flex: 1;
+}
+.stat-box p {
+  font-size: 0.75rem;
+  color: #666;
+  margin-bottom: 0.25rem;
+}
+.stat-box h4 {
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+.stat-box span {
+  font-size: 0.75rem;
+  color: #888;
+}
+/* Axis tick styling */
+.recharts-cartesian-axis-tick-value {
+  fill: #444 !important;
+  font-size: 12px !important;
+}
+
+/* Bold axis labels (Minutes & Days) */
+.recharts-label {
+  fill: #222 !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;   /* bold */
+}
+
+/* Extra spacing for overall chart */
+.progress-chart-container {
+  margin-top: 10px;
+  margin-bottom: 15px;
+}

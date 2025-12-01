@@ -1,0 +1,188 @@
+/* ===========================
+   DevHive Blogs (Synced to Courses CSS)
+   - Same font (Poppins)
+   - Same paddings (4rem 8% section, 0 6% inner)
+   - Same color tokens (#ff6b00 / #ff5e00 / #999)
+=========================== */
+
+.blog-wrapperssection {
+  padding: 4rem 8%;                 
+  background: #ffffff;              
+  font-family: 'Poppins', sans-serif;
+
+  display: flex;
+  justify-content: center; /* horizontally center */
+}
+/* SEARCH BAR STYLING */
+.blog-wrapperssection .dv-controls {
+  width: 100%;
+  display: flex;
+  justify-content: flex-start;
+  margin-bottom: 20px;
+}
+
+.blog-wrapperssection .dv-input {
+  width: 1150px;
+  padding: 10px 14px;
+  font-size: 15px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  outline: none;
+  font-family: 'Poppins', sans-serif;
+  transition: all .2s ease;
+  background: #f8f9fc;
+  color: #333;
+}
+
+/* Focus glow */
+.blog-wrapperssection .dv-input:focus {
+  border-color: #ff6b00;
+  box-shadow: 0 0 0 3px rgba(255, 107, 0, .25);
+  background: #fff;
+}
+
+/* Placeholder color */
+.blog-wrapperssection .dv-input::placeholder {
+  color: #999;
+}
+
+.dv-thumb img { object-fit: cover; width: 100%; height: 100%; }
+.dv-thumb { aspect-ratio: 16/9; overflow: hidden; }
+
+/* align with courses: inner padding 0 6% */
+.dv-container{ padding: 0 6%; }
+
+/* Grid: replicate courses grid feel */
+.dv-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);  /* 👈 FIXED 3 columns */
+  gap: 0.8rem;
+  margin-top: 2rem;
+}
+
+
+/* Card: same hover + shadow vibe as courses */
+.dv-card{
+  background: #fff;
+  border-radius: 18px;               /* close to courses radius */
+  overflow: hidden;
+  border: 1px solid rgba(17,24,39,.06);
+  box-shadow: 0 10px 30px rgba(17,24,39,.08);
+  transition: transform .25s ease, box-shadow .25s ease;
+}
+.dv-card:hover{
+  transform: translateY(-6px);       /* same lift as courses */
+  box-shadow: 0 16px 40px rgba(17,24,39,.12);
+}
+
+/* Thumbnail: match courses image height */
+.dv-thumb{
+  position: relative;
+  padding: 12px 12px 0;              /* inset look (blogs design) */
+  background: #f6f7fb;
+  min-height: 160px;
+}
+.dv-thumb img{
+  width: 100%;
+  height: 180px;                     /* courses card image height */
+  object-fit: cover;
+  border-radius: calc(18px - 10px);
+  display: block;
+}
+/* fallback when no image */
+.dv-img-fallback{
+  height: 180px;
+  border-radius: calc(18px - 10px);
+  background: #ffe7cf;
+  color: #9a4a00;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 800; letter-spacing: .4px;
+}
+
+/* Tag pill: use courses orange tones */
+.dv-pill{
+  position: absolute;
+  top: 14px; left: 14px;
+  background: #ff5e00;               /* same as .course-tag bg */
+  color: #fff;
+  padding: 4px 10px;
+  font-size: 11px;
+  font-weight: 700;
+  border-radius: 6px;
+  /* text-transform: uppercase; */    /* enable if you want exact uppercase like courses */
+  box-shadow: 0 8px 18px rgba(255,94,0,.25);
+}
+
+/* Body/content: sizes aligned to courses */
+.dv-body{ padding: 1rem 1.2rem; }
+
+.dv-title{
+  font-size: 18px;                   /* .course-details h3 = 16px → blogs a bit bolder */
+  font-weight: 700;
+  color: #1d1d1d;
+  margin: .4rem 0 .6rem;
+  line-height: 1.4;
+  min-height: 44px;                  /* same height discipline */
+}
+
+.dv-excerpt{
+  color: #666;                       /* close to courses text */
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 0 0 12px;
+}
+
+/* Divider + meta row (mirrors courses subtler meta) */
+.dv-divider{
+  height: 1px;
+  background: #EFEFF4;
+  margin: 8px 0 12px;
+}
+.dv-meta{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.dv-time{
+  font-size: 13px;
+  color: #999;                       /* same meta tone */
+  font-weight: 600;
+}
+
+/* Read More link: use courses accent color */
+.dv-link{
+  display: inline-flex; align-items: center; gap: 6px;
+  color: #ff6b00;                    /* courses active/orange */
+  font-weight: 700;
+  text-decoration: none;
+  padding: 8px 10px;
+  border-radius: 10px;
+  transition: background .2s ease, transform .2s ease;
+}
+.dv-link:hover{
+  background: #fff3e6;               /* soft tint like filters hover */
+  transform: translateX(2px);
+}
+
+/* Skeleton (unchanged) */
+.dv-skel .dv-thumb{
+  background: linear-gradient(90deg,#f2f3f7 25%,#e9ebf2 37%,#f2f3f7 63%);
+  background-size: 400% 100%;
+  animation: dv-shimmer 1.4s infinite;
+}
+.dv-sk{ height:12px; background:#eef1f6; border-radius:6px; margin:10px 0; }
+.dv-sk-title{ height:20px; width:80%; }
+.dv-sk-short{ width:60%; }
+.dv-sk-pill{ width:120px; height:36px; border-radius:10px; background:#ffe9d6; }
+@keyframes dv-shimmer{ 0%{background-position:100% 0} 100%{background-position:-100% 0} }
+
+/* Responsive: mirror courses behavior */
+@media (max-width: 1200px){
+  .dv-thumb img{ height: 200px; }
+}
+@media (max-width: 720px){
+  .dv-grid{ gap: .8rem; }
+  .dv-card{ grid-column: span 12; }  /* 1 per row on mobile */
+  .dv-thumb{ padding: 10px 10px 0; }
+  .dv-thumb img{ height: 210px; }
+}

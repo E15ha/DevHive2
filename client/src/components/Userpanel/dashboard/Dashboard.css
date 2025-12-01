@@ -1,0 +1,47 @@
+.dashboard-container {
+  padding: 1rem 0.5rem;
+}
+/* Remove unwanted global padding/margin from parent layout */
+.dashboard-container,
+.dashboard-grid,
+.dashboard-main {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+/* ALSO remove top padding added by layout wrapper */
+.main-content,
+.page-content,
+.layout-container,
+.wrapper,
+.app-main {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
+
+.dashboard-heading {
+  font-size: 1.75rem;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  margin-top: -5%;
+}
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+@media (min-width: 1024px) {
+  .dashboard-grid {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+.dashboard-main {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.dashboard-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}

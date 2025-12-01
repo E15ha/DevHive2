@@ -1,0 +1,148 @@
+/* MAIN WRAPPER (white card) */
+.all-lessons-container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 25px 35px;
+    margin-top: 0 !important;
+  padding-top: 0 !important;
+
+  background: #ffffff;
+  border-radius: 18px;
+
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid #f1f1f1;
+}
+
+/* PAGE TITLE */
+.all-lessons-container h2 {
+  font-size: 28px;
+  margin-bottom: 1.8rem;
+  color: #0F172A;
+  font-weight: 800;
+  text-align: center;
+  letter-spacing: -0.5px;
+}
+
+/* =============== TABLE =============== */
+
+.lesson-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0 10px;   /* row gaps */
+  font-size: 15px;
+}
+
+/* TABLE HEADER */
+.lesson-table thead th {
+  background: #f8fafc;
+  padding: 14px 18px;
+  text-align: left;
+  font-weight: 700;
+  color: #334155;
+  text-transform: uppercase;
+  border-radius: 10px;
+}
+
+/* ROW STYLE */
+.lesson-table tbody tr {
+  background: #ffffff;
+  transition: 0.25s ease;
+}
+
+.lesson-table tbody tr td {
+  padding: 16px 18px;
+  border-bottom: none;
+  font-size: 15px;
+  color: #1e293b;
+}
+
+/* FIRST AND LAST CELL RADIUS */
+.lesson-table tbody tr td:first-child {
+  border-radius: 12px 0 0 12px;
+}
+.lesson-table tbody tr td:last-child {
+  border-radius: 0 12px 12px 0;
+}
+
+/* EVEN ROW SHADE */
+.lesson-table tbody tr:nth-child(even) {
+  background: #fff7f2;
+}
+
+/* ROW HOVER */
+.lesson-table tbody tr:hover {
+  background: #ffeede;
+  transform: scale(1.01);
+}
+/* Dropdown styling */
+.role-select {
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Specific style for Admin */
+.admin-select {
+  background-color: #d1fae5; /* Light Green */
+  color: #065f46; /* Dark Green Text */
+  border-color: #34d399;
+}
+
+/* Specific style for User */
+.user-select {
+  background-color: #f3f4f6; /* Light Grey */
+  color: #374151; /* Dark Grey Text */
+  border-color: #9ca3af;
+}
+
+.role-select:hover {
+  opacity: 0.9;
+}
+/* DELETE BUTTON */
+.delete-btn {
+  background: #EF4444;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  color: #fff;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 600;
+  transition: 0.2s;
+}
+
+.delete-btn:hover {
+  background: #d52727;
+  transform: scale(1.05);
+}
+
+/* ROLE BADGES (DEVHIVE STYLE) */
+.role-badge {
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 600;
+  border-radius: 20px;
+}
+
+.role-badge.admin {
+  background-color: #DBEAFE;
+  color: #1E40AF;
+}
+
+.role-badge.user {
+  background-color: #F0F9FF;
+  color: #0369A1;
+}
+
+/* EMPTY MESSAGE */
+.status-msg {
+  text-align: center;
+  font-size: 16px;
+  color: #6b7280;
+  margin-top: 20px;
+}

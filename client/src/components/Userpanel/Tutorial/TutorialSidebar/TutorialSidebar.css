@@ -1,0 +1,52 @@
+/* src/components/Userpanel/Tutorial/TutorialSidebar/TutorialSidebar.css */
+
+.ts-wrap{
+  width:260px;
+  min-height:100vh;
+  background:#fff;
+  border-right:1px solid #eee;
+  padding:16px;
+  display:flex; flex-direction:column; gap:16px;
+  font-family:Inter, system-ui, sans-serif;
+}
+
+/* back button row */
+.ts-headrow {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.ts-back {
+  background: #f5f5f5;
+  border: 1px solid #e6e6e6;
+  border-radius: 50%;      /* 👈 circular button */
+  padding: 8px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+}
+
+.ts-back:hover {
+  background: #eee;
+}
+
+
+/* brand */
+.ts-brand{ display:flex; align-items:center; gap:12px; }
+.ts-logo{ width:28px; height:28px; object-fit:contain; }
+.ts-title{ font-weight:700; font-size:18px; color:#222; }
+.ts-sub{ font-size:12.5px; color:#7a7a7a; }
+
+/* nav */
+.ts-nav{ display:flex; flex-direction:column; gap:10px; margin-top:6px; }
+.ts-item{
+  padding:10px 14px; text-align:left; border:none; cursor:pointer;
+  background:#f9f9f9; border-radius:8px; color:#333; transition:0.2s;
+}
+.ts-item:hover{ background:#f0f0f0; }
+.ts-item.is-active{
+  background:#ffe9cc; color:#d35400; font-weight:700;
+  border-left:4px solid #f39c12;
+}

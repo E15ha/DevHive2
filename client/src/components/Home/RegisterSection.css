@@ -1,0 +1,215 @@
+.register-section {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+/* Top Half */
+.top-bg {
+  position: relative;
+  height: 80vh;
+  background-image: url('../../assets/Home/Registrationsection/background.png');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  color: white;
+  margin-bottom: 2%;
+}
+
+.register-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  z-index: 1;
+  opacity: 0.85;
+  pointer-events: none;
+}
+
+.register-content {
+  position: relative;
+  z-index: 2;
+  padding: 2rem 14%;
+  width: 100%;
+
+}
+
+.registerLft h2 {
+
+  font-size: 1.7rem;
+  margin-bottom: 3rem;
+  margin-left: -59%;
+}
+
+.registerLft p {
+  max-width: 500px;
+  margin-left: 8%;
+}
+
+/* Form Section */
+.bottom-form {
+  background: white;
+  display: flex;
+  justify-content: flex-start;
+  padding: 3rem 2%;
+  
+}
+
+/* FORM SECTION — FIXED */
+.Register-form {
+  background: #fff;
+  padding: 1.2rem;
+  max-width: 420px;
+  width: 100%;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  margin-left: 55%;
+  margin-top: -35%;
+  z-index: 3;
+  border-radius: 10px;
+}
+
+/* Title */
+.Register-form h4 {
+  color: #000;
+  margin-bottom: 0.8rem;
+  font-size: 1.2rem;
+  font-weight: 600;
+}
+
+/* Input fields */
+.Register-form input,
+.Register-form textarea {
+  width: 100%;
+  padding: 0.65rem 1rem;
+  border: none;
+  background: #f0f1f3;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  outline: none;
+  margin-bottom: 0.6rem;   /* 🔥 LESS SPACE */
+}
+
+/* FIRST NAME + LAST NAME same row */
+.Register-form .name-row {
+  display: flex;
+  gap: 0.8rem;              /* 🔥 Smaller gap */
+}
+
+/* Both inputs equal width */
+.Register-form .name-row input {
+  flex: 1;
+}
+
+/* Email + Phone row */
+.Register-form .form-row {
+  display: flex;
+  gap: 0.8rem;
+  margin-bottom: 0.6rem !important;  /* 🔥 reduced spacing */
+}
+
+.Register-form .form-row input {
+  flex: 1;
+}
+
+/* Textarea */
+.Register-form textarea {
+  min-height: 90px;         /* 🔥 smaller */
+  resize: vertical;
+}
+
+/* Button */
+.Register-form button {
+  background: #f57c00;
+  border: none;
+  color: white;
+  padding: 0.6rem 1.6rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.95rem;
+  margin-top: 0.3rem;       /* 🔥 tighter */
+  align-self: flex-start;
+}
+
+/* Password validation box smaller */
+.small-pass-box {
+  margin-bottom: 0.4rem;
+  padding: 0.6rem 0.8rem;
+  font-size: 0.75rem;
+}
+
+
+.Register-form button {
+  background: #f57c00;
+  border: none;
+  color: white;
+  padding: 0.5rem 1.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  width: fit-content;         /* Auto width based on content */
+  align-self: flex-start;     /* Align button to the start (left) */
+}
+.underline {
+  position: relative;
+  display: inline-block;
+}
+
+.underline::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: var(--brand-orange);
+  z-index: -1;
+}
+.reg-play {
+  position: absolute;
+  bottom: 5%;
+  left: 12%;
+  width: 120px;
+  height: auto;
+  z-index: 3;
+  cursor: pointer;
+}
+.dots {
+  position: absolute;
+  top: 2%;
+  left: 3%;
+  width: 70px;
+  height: auto;
+  z-index: 3;
+  cursor: pointer;
+}
+.deshape {
+  position: absolute;
+  bottom: 7%;
+  left: -1%;
+  width: 90px;
+  height: auto;
+  z-index: 3;
+  cursor: pointer;
+}
+.arrow {
+  position: absolute;
+  top: 50%;
+  left: 7%;
+  width: 20px;
+  height: auto;
+  z-index: 3;
+  cursor: pointer;
+}
+.hexagon {
+  position: absolute;
+  top: 40%;
+  left: 45%;
+  width: 38px;
+  height: auto;
+  z-index: 3;
+  cursor: pointer;
+}

@@ -1,0 +1,140 @@
+.crousel-wrapper {
+  width: 100%;
+  max-width: 1500px;
+  max-height: 2000px;
+  background-color: #ffffff;
+ 
+  padding: 3rem 2rem;       /* increased padding */
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  margin: 3rem auto;        /* added vertical spacing */
+}
+
+
+.crousel-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1e293b;
+  margin-bottom: 2rem;
+}
+
+.crousel-card {
+  width: 260px;                   /* was 220px */
+  background-color: #ffffff;
+  border: 2px solid #e5e7eb;
+  border-radius: 14px;
+  padding: 2rem 1.2rem;           /* bigger padding */
+  text-align: center;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.07);
+}
+
+
+
+.crousel-cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 2rem;
+  flex-wrap: wrap;        /* wrap for better layout */
+  margin-top: 1rem;
+}
+
+.crousel-card.active {
+  border-color: #facc15;
+  box-shadow: 0 0 0 3px rgba(250, 204, 21, 0.4);
+}
+
+.crousel-card h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 0.3rem;
+}
+
+.level-tag {
+  display: inline-block;
+  background-color: #fef3c7;
+  color: #92400e;
+  padding: 0.25rem 0.75rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  margin-bottom: 0.5rem;
+}
+
+.crousel-card p {
+  font-size: 0.875rem;
+  color: #475569;
+  margin-bottom: 1rem;
+}
+
+.crousel-card img.avatar {
+  width: 60px;
+  height: auto;
+  margin-top: 1rem;
+}
+
+.crousel-controls {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+  gap: 1rem;
+}
+
+.crousel-controls button {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background-color: #f3f4f6;
+  border-radius: 50%;
+  cursor: pointer;
+  font-size: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background-color 0.2s ease;
+}
+
+.crousel-controls button:hover {
+  background-color: #e2e8f0;
+}
+
+.crousel-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.back-button {
+  background: none;
+  border: none;
+  color: #1e293b;
+  font-size: 0.95rem;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.back-button:hover {
+  text-decoration: underline;
+}
+
+.startt-button {
+  background-color: #facc15;
+  color: white;
+  padding: 0.5rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 600;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  width: auto;         /* ✅ Fix width */
+  min-width: 140px;    /* ✅ Optional for consistent look */
+   background-color: #fde68a;
+}
+
+

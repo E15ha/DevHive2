@@ -1,0 +1,31 @@
+.white-floating-box {
+    width: calc(100% - 410px);
+    height: 80px;
+    margin: -120px auto 60px;
+    background: #f0eded;
+    border-radius: 12px;
+    box-shadow: 
+      0 10px 20px rgba(95, 45, 237, 0.1),   /* primary purple glow */
+      0 5px 15px rgba(0, 0, 0, 0.05);       /* subtle depth */
+    position: relative;
+    z-index: 5;
+  }
+  
+  .logo-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;  
+    padding: 10px 40px 30px 40px;       /* Equal space from left and right */
+    gap: 20px;
+  }
+  
+  .logo-row img {
+    width: 100px;
+    height: auto;
+    object-fit: contain;
+  }
+  
+.logo-row img:hover {
+    transform: scale(1.05);
+  }
+  
